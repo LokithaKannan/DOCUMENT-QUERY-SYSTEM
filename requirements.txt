@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+cohere
+PyPDF2
+python-docx
+pydantic
+numpy
+faiss-cpu
+python-dotenv
